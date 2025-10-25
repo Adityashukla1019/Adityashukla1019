@@ -77,7 +77,7 @@
   <a href="https://www.linkedin.com/in/aditya-shukla-61b7a52a5/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="24aditya.sh@gmail.com" target="_blank">
+  <a href="0105cd231019@oriental.ac.in" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="#" target="_blank">
