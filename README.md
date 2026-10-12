@@ -13,7 +13,7 @@
 ---
 
 ### 👨‍💻 About Me  
-🎓 **3rd Year B.Tech Student (CSE)**  
+🎓 **4TH Year B.Tech Student (CSE)**  
 💡 Passionate about **Data Science**, **Web Development**, and **AI-based problem solving**  
 🏆 **Smart India Hackathon (SIH)** participant — building innovative, real-world solutions  
 💬 Love collaborating on **open-source** and learning from the community  
